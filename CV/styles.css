@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+}
+
+.container {
+  display: flex;
+  width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* LEFT SIDE */
+.left {
+  width: 35%;
+  background: #1f2a36;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 8px solid #f4b400;
+  margin-top: 20px;
+  object-fit: cover;
+}
+
+.name {
+  font-size: 24px;
+  margin-top: 20px;
+  color: #f4b400;
+  font-weight: bold;
+}
+
+.title {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.section {
+  text-align: left;
+  margin-top: 25px;
+}
+
+.section h3 {
+  color: #f4b400;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+}
+
+.section p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* SKILLS */
+.skills div {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.bar {
+  height: 6px;
+  background: #444;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: #f4b400;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 65%;
+  padding: 30px;
+}
+
+.right h2 {
+  font-size: 18px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.item {
+  margin-bottom: 20px;
+}
+
+.item h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #000;
+}
+
+.item span {
+  font-size: 13px;
+  color: gray;
+}
+
+.item p {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #444;
+}
